@@ -1,11 +1,11 @@
 [
   {
-    "id": "49733489926",
-    "runNumber": 203,
+    "id": "49909324903",
+    "runNumber": 204,
     "tag": "@dailyTests",
     "ambiente": "QA",
-    "date": "2026-12-16T06:17:10Z",
-    "dateFormatted": "16/12/2026 01:17",
+    "date": "2026-12-16T21:28:46Z",
+    "dateFormatted": "16/12/2026 16:28",
     "total": 0,
     "passed": 0,
     "failed": 0,
@@ -15,7 +15,7 @@
     "commit": "d0b9e2ed07d1106e6bf64b30a07e69bb51ac7a00",
     "commitShort": "d0b9e2e",
     "actor": "MonoSama21",
-    "reportUrl": "https://MonoSama21.github.io/BE-APIGATEWAY-INDRA/reports/203/karate-summary.html",
-    "actionsUrl": "https://github.com/MonoSama21/BE-APIGATEWAY-INDRA/actions/runs/49733489926"
+    "reportUrl": "https://MonoSama21.github.io/BE-APIGATEWAY-INDRA/reports/204/karate-summary.html",
+    "actionsUrl": "https://github.com/MonoSama21/BE-APIGATEWAY-INDRA/actions/runs/49909324903"
   }
 ]
